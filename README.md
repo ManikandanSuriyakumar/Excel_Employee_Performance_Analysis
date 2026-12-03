@@ -37,8 +37,8 @@ performance ratings, experience levels, and differences across
 departments and cities.
 
 The analysis uses a dataset containing **15 employee records and 9
-attributes**. It covers four departments---Finance, HR, IT, and
-Sales---and three cities---Bangalore, Chennai, and Hyderabad.
+attributes**. It covers four departments:- Finance, HR, IT, and
+Sales and three cities:- Bangalore, Chennai, and Hyderabad.
 
 **Microsoft Excel** was used to organize and clean the dataset, apply
 formulas for missing-value imputation, summarize information using Pivot
@@ -106,35 +106,19 @@ Excel_Employee_Performance_Analysis/
 
 ### Dataset Attributes
 
-  -----------------------------------------------------------------------
-  Attribute               Data Type               Description
-  ----------------------- ----------------------- -----------------------
-  Employee_ID             Text                    Unique employee
-                                                  identifier
+| Attribute | Data Type | Description |
+|---|---|---|
+| Employee_ID | Text | Unique employee identifier |
+| Name | Text | Employee name |
+| Gender | Categorical | Gender category recorded in the dataset |
+| Department | Categorical | Employee department: IT, HR, Finance, or Sales |
+| Age | Numeric | Employee age in years |
+| Salary | Numeric | Employee salary in INR |
+| Experience_Years | Numeric | Years of work experience |
+| City | Categorical | City associated with the employee record |
+| Performance_Rating | Numeric | Employee performance rating |
 
-  Name                    Text                    Employee name
-
-  Gender                  Categorical             Gender category
-                                                  recorded in the dataset
-
-  Department              Categorical             Employee department:
-                                                  IT, HR, Finance, or
-                                                  Sales
-
-  Age                     Numeric                 Employee age in years
-
-  Salary                  Numeric                 Employee salary in INR
-
-  Experience_Years        Numeric                 Years of work
-                                                  experience
-
-  City                    Categorical             City associated with
-                                                  the employee record
-
-  Performance_Rating      Numeric                 Employee performance
-                                                  rating as represented
-                                                  in the dataset
-  -----------------------------------------------------------------------
+---
 
 ## 🧹 Data Cleaning
 
@@ -148,57 +132,27 @@ for missing values.
 Missing values were handled using predefined replacement values or
 average-based imputation, depending on the attribute.
 
-  -----------------------------------------------------------------------
-  Attribute                           Imputation Approach
-  ----------------------------------- -----------------------------------
-  Name                                Replaced a missing name with
-                                      `Mani`.
+| Attribute | Imputation Approach |
+|---|---|
+| Name | Replaced a missing name with `Mani`. |
+| Department | Replaced a missing department with `IT`. |
+| Age | Replaced a missing age with the overall average age, rounded to a whole number. |
+| Salary | Replaced a missing salary with the average salary for the corresponding department. |
+| Experience_Years | Replaced missing experience with the department-wise average, rounded to a whole number. |
+| City | Replaced a missing city with `Chennai`. |
+| Performance_Rating | Replaced a missing rating with the overall average rating, rounded to a whole number. |
 
-  Department                          Replaced a missing department with
-                                      `IT`.
-
-  Age                                 Replaced a missing age with the
-                                      overall average age, rounded to a
-                                      whole number.
-
-  Salary                              Replaced a missing salary with the
-                                      average salary for the
-                                      corresponding department.
-
-  Experience_Years                    Replaced missing experience with
-                                      the department-wise average,
-                                      rounded to a whole number.
-
-  City                                Replaced a missing city with
-                                      `Chennai`.
-
-  Performance_Rating                  Replaced a missing rating with the
-                                      overall average rating, rounded to
-                                      a whole number.
-  -----------------------------------------------------------------------
+---
 
 ### Excel Functions Used in Data Imputation
 
-  -----------------------------------------------------------------------
-  Excel Function                      Simple Description
-  ----------------------------------- -----------------------------------
-  `IF()`                              Checks a condition and returns one
-                                      value if TRUE and another value if
-                                      FALSE.
-
-  `ISBLANK()`                         Checks whether a referenced cell is
-                                      empty.
-
-  `AVERAGE()`                         Calculates the arithmetic mean of a
-                                      range of numerical values.
-
-  `AVERAGEIF()`                       Calculates the average of values
-                                      that meet a specified condition,
-                                      such as a department.
-
-  `ROUND()`                           Rounds a number to a specified
-                                      number of digits.
-  -----------------------------------------------------------------------
+| Excel Function | Simple Description |
+|---|---|
+| `IF()` | Checks a condition and returns one value if TRUE and another value if FALSE. |
+| `ISBLANK()` | Checks whether a referenced cell is empty. |
+| `AVERAGE()` | Calculates the arithmetic mean of a range of numerical values. |
+| `AVERAGEIF()` | Calculates the average of values that meet a specified condition, such as a department. |
+| `ROUND()` | Rounds a number to a specified number of digits. |
 
 `IF()` and `ISBLANK()` identify missing values. `AVERAGE()` and
 `AVERAGEIF()` calculate replacement values, while `ROUND()` rounds
@@ -227,31 +181,31 @@ distribution across the 15 employee records.
 
 ### Key Performance Indicators
 
-  KPI                                Result
-  ---------------------------- ------------
-  Total Employees                        15
-  Average Age                      28 years
-  Average Performance Rating           3.87
-  Average Experience             4.60 years
-  Average Salary                 ₹48,193.33
+| KPI | Result |
+|---|---:|
+| Total Employees | 15 |
+| Average Age | 28 years |
+| Average Performance Rating | 3.87 |
+| Average Experience | 4.60 years |
+| Average Salary | ₹48,193.33 |
 
 ### Salary Descriptive Statistics
 
-  Statistic                      Value
-  -------------------- ---------------
-  Mean                      ₹48,193.33
-  Standard Error              2,240.50
-  Median                       ₹46,200
-  Mode                         ₹45,000
-  Standard Deviation          8,677.43
-  Sample Variance        75,297,809.52
-  Kurtosis                     -0.2196
-  Skewness                      0.6849
-  Range                        ₹29,000
-  Minimum                      ₹36,000
-  Maximum                      ₹65,000
-  Sum                         ₹722,900
-  Count                             15
+| Statistic | Value |
+|---|---:|
+| Mean | ₹48,193.33 |
+| Standard Error | 2,240.50 |
+| Median | ₹46,200 |
+| Mode | ₹45,000 |
+| Standard Deviation | 8,677.43 |
+| Sample Variance | 75,297,809.52 |
+| Kurtosis | -0.2196 |
+| Skewness | 0.6849 |
+| Range | ₹29,000 |
+| Minimum | ₹36,000 |
+| Maximum | ₹65,000 |
+| Sum | ₹722,900 |
+| Count | 15 |
 
 **Interpretation:** The average salary is ₹48,193.33, while the median
 salary is ₹46,200. Salaries range from ₹36,000 to ₹65,000. The standard
@@ -269,47 +223,14 @@ users to filter the dashboard and explore different employee groups.
 
 ### Key Findings
 
-  -----------------------------------------------------------------------
-  Analysis Area                       Key Insight
-  ----------------------------------- -----------------------------------
-  Employee Distribution by Department IT has the largest workforce, with
-                                      7 employees (46.67%). Finance and
-                                      HR have 3 employees each (20%),
-                                      while Sales has 2 employees
-                                      (13.33%).
-
-  Average Salary by Department        Finance records the highest average
-                                      salary at ₹62,500. HR records the
-                                      lowest average salary at
-                                      approximately ₹39,667.
-
-  Performance Rating by Department &  The dashboard compares average
-  City                                performance ratings across
-                                      departments and cities. Finance has
-                                      the highest department-level
-                                      average rating, while the displayed
-                                      city-level values vary by
-                                      department.
-
-  Gender-wise Performance Rating      The average rating is approximately
-                                      3.86 for female employees and 3.88
-                                      for male employees, indicating very
-                                      similar averages.
-
-  Employee Distribution by City       Chennai has the largest employee
-                                      group, with 8 employees (53.33%),
-                                      followed by Bangalore with 4
-                                      (26.67%) and Hyderabad with 3
-                                      (20%).
-
-  Experience vs Performance           The scatter plot provides an
-                                      exploratory view of the
-                                      relationship between years of
-                                      experience and performance ratings.
-                                      The plotted trend line indicates a
-                                      positive association in this
-                                      dataset.
-  -----------------------------------------------------------------------
+| Analysis Area | Key Insight |
+|---|---|
+| Employee Distribution by Department | IT has the largest workforce, with 7 employees (46.67%). Finance and HR have 3 employees each (20%), while Sales has 2 employees (13.33%). |
+| Average Salary by Department | Finance records the highest average salary at ₹62,500. HR records the lowest average salary at approximately ₹39,667. |
+| Performance Rating by Department & City | The dashboard compares average performance ratings across departments and cities. Finance has the highest department-level average rating, while the displayed city-level values vary by department. |
+| Gender-wise Performance Rating | The average rating is approximately 3.86 for female employees and 3.88 for male employees, indicating very similar averages. |
+| Employee Distribution by City | Chennai has the largest employee group, with 8 employees (53.33%), followed by Bangalore with 4 (26.67%) and Hyderabad with 3 (20%). |
+| Experience vs Performance | The scatter plot provides an exploratory view of the relationship between years of experience and performance ratings. The plotted trend line indicates a positive association in this dataset. |
 
 ---
 
