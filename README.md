@@ -218,7 +218,7 @@ with some higher salaries influencing the mean.
 ## 📊 Dashboard Insights
 
 The interactive Excel dashboard contains five KPI cards and six
-visualizations. Three slicers---**Gender, Department, and City**---allow
+visualizations. Three slicers such as **Gender, Department, and City** allow
 users to filter the dashboard and explore different employee groups.
 
 ### Key Findings
@@ -273,10 +273,12 @@ periods and relevant employee attributes, followed by model validation.
 
 ### 4. Prescriptive Analytics --- What should be considered?
 
-The project uses observed patterns to identify areas that may merit
-further HR review. The recommendations below are considerations for
-further investigation rather than conclusions about the causes of
-employee performance.
+The project uses Data-driven recommendations based on observed workforce and performance patterns.
+Evaluate departmental salary differences in relation to job roles, employee experience, responsibilities, 
+and performance to support fair and consistent compensation practices. Establish consistent performance monitoring across 
+departments and locations to identify variations, evaluate progress, and support evidence-based workforce planning.
+Incorporate additional employee information, including training participation, historical performance ratings, 
+job roles, and tenure, to improve the depth of future analysis.
 
 ---
 
