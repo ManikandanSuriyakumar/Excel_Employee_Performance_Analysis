@@ -1,4 +1,4 @@
-# 📊 Employee Performance Analysis
+# 👨‍💼 Employee Performance Analysis
 
 An Excel-based Data Analytics project that examines employee
 distribution, salary patterns, work experience, and performance ratings
@@ -10,26 +10,26 @@ Tables, Pivot Charts, and an Interactive Dashboard.
 
 ## 📑 Table of Contents
 
--   [Project Overview](#-project-overview)
--   [Objectives](#-objectives)
--   [Repository Structure](#-repository-structure)
--   [Data Sources](#-data-sources)
--   [Data Cleaning](#-data-cleaning)
--   [Data Transformation](#-data-transformation)
--   [Exploratory Data Analysis](#-exploratory-data-analysis)
--   [Dashboard Insights](#-dashboard-insights)
--   [Types of Analytics](#-types-of-analytics)
--   [Recommendations](#-recommendations)
--   [Project Screenshots](#-project-screenshots)
--   [Conclusion](#-conclusion)
--   [Tools & Technologies](#-tools--technologies)
--   [Key Learnings](#-key-learnings)
--   [Author](#-author)
--   [Acknowledgement](#-acknowledgement)
+* [📖 Project Overview](#-project-overview)
+* [🎯 Project Objectives](#-project-objectives)
+* [🧰 Tools and Technologies](#-tools-and-technologies)
+* [📁 Repository Structure](#-repository-structure)
+* [📊 Data Sources](#-data-sources)
+* [🧹 Data Cleaning](#-data-cleaning)
+* [⚙️ Data Transformation](#-data-transformation)
+* [🔍 Exploratory Data Analysis](#-exploratory-data-analysis)
+* [💡 Dashboard Insights](#-dashboard-insights)
+* [🧮 Types of Analytics](#-types-of-analytics)
+* [✅ Business Recommendations](#-business-recommendations)
+* [📷 Project Screenshots](#-project-screenshots)
+* [📚 Key Learnings](#-key-learnings)
+* [🏁 Conclusion](#-conclusion)
+* [👤 Author](#-author)
+* [🙏 Acknowledgement](#-acknowledgement)
 
 ---
 
-## 📌 Project Overview
+## 📖 Project Overview
 
 The **Employee Performance Analysis** project focuses on analyzing
 employee data to understand workforce composition, salary distribution,
@@ -49,7 +49,7 @@ investigation.
 
 ---
 
-## 🎯 Objectives
+## 🎯 Project Objectives
 
 -   Analyze employee distribution across departments and cities.
 -   Review average salary and performance ratings by department.
@@ -57,6 +57,17 @@ investigation.
 -   Explore the relationship between employee experience and performance.
 -   Calculate descriptive statistics to understand salary distribution.
 -   Present findings through Excel summaries, charts, and an interactive dashboard.
+
+---
+
+## 🧰 Tools and Technologies
+
+-   **Microsoft Excel**
+-   Excel formulas and functions
+-   Data cleaning and Imputation
+-   Descriptive Statistics
+-   Pivot Tables & Pivot Charts
+-   Data visualization
 
 ---
 
@@ -97,7 +108,7 @@ Excel_Employee_Performance_Analysis/
 
 ---
 
-## 📂 Data Sources
+## 📊 Data Sources
 
 -   **Source dataset:** `EPA_Raw_Dataset.xlsx`
 -   **Cleaned dataset:** `EPA_Cleaned_Data` worksheet in `Employee_Performance_Analysis_Dashboard_V4.xlsx`
@@ -142,8 +153,6 @@ average-based imputation, depending on the attribute.
 | City | Replaced a missing city with `Chennai`. |
 | Performance_Rating | Replaced a missing rating with the overall average rating, rounded to a whole number. |
 
----
-
 ### Excel Functions Used in Data Imputation
 
 | Excel Function | Simple Description |
@@ -160,7 +169,7 @@ selected imputed values to whole numbers.
 
 ---
 
-## 🔄 Data Transformation
+## ⚙️ Data Transformation
 
 After data cleaning and imputation, the prepared employee data was
 organized for analysis and dashboard reporting.
@@ -215,7 +224,7 @@ with some higher salaries influencing the mean.
 
 ---
 
-## 📊 Dashboard Insights
+## 💡 Dashboard Insights
 
 The interactive Excel dashboard contains five KPI cards and six
 visualizations. Three slicers such as **Gender, Department, and City** allow
@@ -234,7 +243,7 @@ users to filter the dashboard and explore different employee groups.
 
 ---
 
-## 📈 Types of Analytics
+## 🧮 Types of Analytics
 
 ### 1. Descriptive Analytics --- What happened?
 
@@ -282,7 +291,7 @@ job roles, and tenure, to improve the depth of future analysis.
 
 ---
 
-## 💡 Recommendations
+## ✅ Business Recommendations
 
 -   **Review Salary Structure:** Examine departmental salary differences
     alongside job roles, responsibilities, experience, and performance
@@ -318,7 +327,20 @@ job roles, and tenure, to improve the depth of future analysis.
 
 ---
 
-## 📝 Conclusion
+## 📚 Key Learnings
+
+-   Preparing and organizing a structured employee dataset.
+-   Handling missing values using Excel formulas.
+-   Applying `IF()`, `ISBLANK()`, `AVERAGE()`, `AVERAGEIF()`, and `ROUND()`.
+-   Calculating and interpreting descriptive statistics.
+-   Creating Pivot Tables and Pivot Charts for data summarization.
+-   Building an interactive Excel dashboard using slicers.
+-   Comparing workforce and performance patterns across departments, cities, and gender groups.
+-   Communicating findings while recognizing the limitations of a small dataset.
+
+---
+
+## 🏁 Conclusion
 
 The Employee Performance Analysis project summarizes workforce
 distribution, salaries, experience, and performance ratings across 15
@@ -337,39 +359,15 @@ performance.
 
 ---
 
-## 🛠️ Tools & Technologies
-
--   **Microsoft Excel**
--   Excel formulas and functions
--   Data cleaning and Imputation
--   Descriptive Statistics
--   Pivot Tables & Pivot Charts
--   Data visualization
-
----
-
-## 📚 Key Learnings
-
--   Preparing and organizing a structured employee dataset.
--   Handling missing values using Excel formulas.
--   Applying `IF()`, `ISBLANK()`, `AVERAGE()`, `AVERAGEIF()`, and `ROUND()`.
--   Calculating and interpreting descriptive statistics.
--   Creating Pivot Tables and Pivot Charts for data summarization.
--   Building an interactive Excel dashboard using slicers.
--   Comparing workforce and performance patterns across departments, cities, and gender groups.
--   Communicating findings while recognizing the limitations of a small dataset.
-
----
-
 ## 👤 Author
 
 **Manikandan S**
 
-Aspiring Data Analyst | Learning Advanced Excel | SQL | Power BI | Tableau | Python | Data Visualization & Business Insights
+Aspiring Data Analyst | Advanced Excel | SQL | Power BI | Tableau | Python | Data Visualization & Business Insights
 
--   🔗 LinkedIn: <https://www.linkedin.com/in/manikandan042/>
--   💻 GitHub: <https://github.com/ManikandanSuriyakumar>
--   📧 Email: manisuriyakumar042@gmail.com
+* 🔗 LinkedIn: [https://www.linkedin.com/in/manikandan042/](https://www.linkedin.com/in/manikandan042/)
+* 💻 GitHub: [https://github.com/ManikandanSuriyakumar](https://github.com/ManikandanSuriyakumar)
+* 📧 Email: manisuriyakumar042@gmail.com
 
 ---
 
